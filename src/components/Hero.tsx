@@ -34,8 +34,8 @@ const Hero = () => {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-4 leading-relaxed">
-            Founding Engineer at ChatBlu AI &amp; Final-year Computer Science student at
-            King&apos;s College London · graduating Summer 2027 · London, UK
+            Final-year Computer Science student at King&apos;s College London · previously
+            Software Engineer at ChatBlu AI · graduating Summer 2027 · London, UK
           </p>
 
           <p className="text-base md:text-lg text-muted-foreground/90 max-w-2xl mb-10 leading-relaxed">

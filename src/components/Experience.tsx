@@ -17,8 +17,8 @@ const Experience = () => {
               Experience
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              Founding engineer at ChatBlu AI, building hotel PMS integrations, WhatsApp and voice
-              agents, and LLM guardrails. Before that, banking technology at ICBC Standard Bank:
+              Software engineering at ChatBlu AI, taking a multi-tenant hospitality AI platform
+              from MVP to production. Before that, banking technology at ICBC Standard Bank:
               CI/CD automation, a legacy Angular migration, and documentation pipelines for LLM
               processing.
             </p>
