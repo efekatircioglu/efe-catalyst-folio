@@ -39,5 +39,19 @@ export const experienceData: ExperienceEntry[] = [
       "Increased line and branch test coverage by running MSTest, Rhino Mocks, and Jasmine suites in Visual Studio, resolving 5 hidden bugs and cleaning legacy code.",
       "Minimized token overhead and streamlined LLM processing by developing a reusable skills library to tokenize and restructure legacy technical documentation, patching gaps across 41 Legal & Compliance applications and data feeds."
     ]
+  },
+  {
+    id: 3,
+    title: "Software Engineer",
+    organization: "King's Labs",
+    location: "London, United Kingdom",
+    dateRange: "Dec 2025 - Apr 2026",
+    category: "Engineering",
+    sortOrder: 202512,
+    bullets: [
+      "Built a client communication platform in a 7-person Agile team, deploying an ElevenLabs AI voice agent that handles customer calls and routes extracted data into a personalized WhatsApp chatbot.",
+      "Engineered RESTful APIs and scalable relational schemas to synchronize a 74k+ line Python & TypeScript codebase, driving the full Software Development Lifecycle from client requirements into a production environment.",
+      "Configured GitHub Actions CI/CD running 595 tests at 94% backend and 97% frontend coverage."
+    ]
   }
 ];

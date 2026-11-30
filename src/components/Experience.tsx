@@ -20,7 +20,8 @@ const Experience = () => {
               Software engineering at ChatBlu AI, taking a multi-tenant hospitality AI platform
               from MVP to production. Before that, banking technology at ICBC Standard Bank:
               CI/CD automation, a legacy Angular migration, and documentation pipelines for LLM
-              processing.
+              processing. Earlier, at King&apos;s Labs, a client communication platform with an AI
+              voice agent and a WhatsApp chatbot.
             </p>
           </div>
 

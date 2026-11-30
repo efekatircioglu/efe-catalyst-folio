@@ -57,6 +57,9 @@ const Navigation = () => {
             <Button variant="ghost" onClick={() => scrollToSection("projects")}>
               Projects
             </Button>
+            <Button variant="ghost" onClick={() => scrollToSection("certificates")}>
+              Certificates
+            </Button>
             <Button variant="hero" asChild>
               <a href="mailto:katirciogluefe04@gmail.com">Contact</a>
             </Button>
@@ -97,6 +100,13 @@ const Navigation = () => {
                 onClick={() => scrollToSection("projects")}
               >
                 Projects
+              </Button>
+              <Button
+                variant="ghost"
+                className="w-full justify-start"
+                onClick={() => scrollToSection("certificates")}
+              >
+                Certificates
               </Button>
               <Button variant="hero" className="w-full justify-start" asChild>
                 <a href="mailto:katirciogluefe04@gmail.com">Contact</a>
